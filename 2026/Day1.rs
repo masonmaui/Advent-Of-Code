@@ -54,7 +54,7 @@ fn three_most_common (list: &Vec<i32>) -> Vec<i32>{
         just_key_array.push(*k);
     }
 
-    for i in 1..3{
+    for i in 0..3{
         list_of_three.push(just_key_array[i]);
     }
 
